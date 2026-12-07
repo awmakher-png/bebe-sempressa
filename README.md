@@ -1,49 +1,59 @@
-# Bebê Sem Pressa
+# Bebê Sem Pressa — site para a Vercel
 
-Site estático com captura de leads, API serverless e PostgreSQL (Neon), pronto para GitHub + Vercel.
+Página de captura do Bebê Sem Pressa, sem aba de contatos e sem falar em
+"isca digital" para a visitante: só "checklist gratuito".
 
-## Incluído
-- Página responsiva preservando o layout e conteúdo do HTML enviado.
-- Imagens extraídas para a pasta raiz, com caminhos relativos para funcionar na prévia local e no Vercel.
-- Formulário: nome, e-mail, WhatsApp, clima e mês previsto do parto.
-- Consentimento explícito, validação dos dados e honeypot antispam.
-- API `POST /api/lead` e script `database.sql`.
+## O que tem aqui
 
-## 1. Criar o banco no Neon
-1. Acesse https://neon.tech/ e crie um projeto PostgreSQL.
-2. Copie a connection string (`DATABASE_URL`).
-3. No SQL Editor do Neon, execute o conteúdo de `database.sql`.
-4. Guarde a connection string; não publique credenciais no GitHub.
+- `index.html` — página completa: primeiro o Perfil de Compra
+  (clima + mês previsto do parto), depois a captura (nome, e-mail,
+  WhatsApp), checklist gratuito de 10 itens com barra de progresso,
+  upsell do Checklist Enxoval Essencial completo (R$ 9,90) e upsell
+  do Planner Rotina Calma (R$ 47), com links diretos para o checkout
+  da Kiwify. Responsiva e com animações leves.
+- `obrigado.html` — página de obrigado com a oferta do Planner
+  (R$ 47) depois da compra do Checklist.
+- `api/lead.js` — recebe o formulário e salva o lead, incluindo
+  clima e mês previsto do parto.
+- `api/interest.js` — registra o interesse nos upsells.
+- `vercel.json` — configuração da Vercel.
+- `package.json` — dependência do Vercel KV.
 
-## 2. Enviar para o GitHub
-Crie um repositório (ex.: `bebe-sem-pressa`) e envie todos os arquivos desta pasta para a raiz do repositório. Não envie `.env` nem credenciais.
+## Como subir na Vercel (jeito mais simples)
 
-Ou use Git no terminal, dentro desta pasta:
-```bash
-git init
-git add .
-git commit -m "Primeira versão do Bebê Sem Pressa"
-git branch -M main
-git remote add origin https://github.com/SEU-USUARIO/bebe-sem-pressa.git
-git push -u origin main
-```
+1. Descompacte este ZIP e suba a pasta para um repositório no GitHub
+   (ou use `vercel` na linha de comando dentro da pasta).
+2. Na Vercel, clique em **Add New → Project** e importe esse repositório.
+3. Não precisa mudar nada em Build: é site estático + 2 funções de API.
+4. Clique em **Deploy**.
 
-## 3. Publicar na Vercel
-1. Acesse https://vercel.com/ e escolha **Add New → Project**.
-2. Importe o repositório.
-3. Escolha **Other** como framework; não precisa de comando de build.
-4. Em **Settings → Environment Variables**, adicione `DATABASE_URL` com a connection string do Neon.
-5. Habilite os ambientes desejados (Production, Preview e Development), salve e faça um novo Deploy.
+## Como salvar os contatos de verdade (importante)
 
-## 4. Testar
-Envie um cadastro no site. Depois, no Neon, consulte:
-```sql
-SELECT id,nome,email,whatsapp,clima,mes_parto,origem,criado_em
-FROM leads ORDER BY criado_em DESC;
-```
+A Vercel sozinha não tem banco de dados. Sem configurar nada, o
+formulário mostra o checklist, mas o lead só aparece no log da função
+e não fica guardado.
 
-## Importante
-- Execute `database.sql` antes de testar o formulário; o banco não é criado automaticamente.
-- `DATABASE_URL` deve ficar somente nas configurações da Vercel.
-- O formulário coleta dados pessoais. Antes de anunciar, publique uma política de privacidade adequada à LGPD, informando controlador, finalidades, base legal, retenção e canal de solicitações.
-- O cadastro fica salvo no banco; envio automático de e-mail ou WhatsApp ainda não está configurado.
+Para guardar os leads de forma persistente, crie um banco KV gratuito
+na Vercel:
+
+1. No projeto, vá em **Storage → Create Database → KV**.
+2. Crie o banco e clique em **Connect** no projeto.
+3. A Vercel preenche sozinha as variáveis `KV_REST_API_URL` e
+   `KV_REST_API_TOKEN`.
+4. Faça um novo deploy (ou redeploy). Pronto: cada lead vai para a
+   lista `leads` e cada interesse para a lista `interesses` no KV.
+
+Para ver os leads: no painel do KV, use o comando
+`LRANGE leads 0 -1` (ou veja os logs da função `/api/lead`).
+
+## Links de venda (Kiwify, já configurados)
+
+- Checklist Enxoval Essencial completo — R$ 9,90:
+  https://pay.kiwify.com.br/ljOdcSy
+- Planner Rotina Calma 0 a 12 meses — R$ 47:
+  https://pay.kiwify.com.br/1i1L6OO
+- Página de obrigado / upsell: `obrigado.html` (no seu domínio da
+  Vercel, ex.: `https://seu-site.vercel.app/obrigado.html`).
+
+Para a upsell ser de 1 clique, cole o HTML do botão gerado na
+Kiwify no lugar do botão normal da `obrigado.html`.

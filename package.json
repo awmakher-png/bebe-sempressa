@@ -1,12 +1,1 @@
-{
-  "name": "bebe-sem-pressa",
-  "version": "1.0.0",
-  "private": true,
-  "description": "Site Bebê Sem Pressa com captura de leads e banco PostgreSQL",
-  "engines": {
-    "node": ">=20"
-  },
-  "dependencies": {
-    "@neondatabase/serverless": "^1.0.2"
-  }
-}
+{"type":"module","dependencies":{"@neondatabase/serverless":"^1.0.2"},"name":"bebe-sem-pressa","private":true,"version":"1.0.0"}
