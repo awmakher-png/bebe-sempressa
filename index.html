@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bebê Sem Pressa — Checklist Enxoval Essencial Grátis</title>
+<meta name="description" content="Mãe, respira. Monte seu plano personalizado de enxoval, sem pressa e sem culpa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--sage:#7a9b7e;--sage-d:#3d5a41;--sage-l:#eef3ea;--terra:#c97b5a;--terra-d:#a85a3c;--cream:#fdf8ef;--ink:#2f3a2f;--muted:#6b7a6b;--card:#fff;--gold:#e8b64c}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+h1,h2,h3{font-family:Lora,Georgia,serif;line-height:1.15}
+img{max-width:100%;display:block}
+.topbar{background:var(--sage-d);color:#fff;padding:10px 16px;text-align:center;font-size:14px;position:sticky;top:0;z-index:30}
+.topbar a{color:#ffe9d6;font-weight:800}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:0;max-width:1100px;margin:0 auto;padding:28px 20px 8px;align-items:center}
+.hero-copy{padding:12px 28px 12px 4px}
+.logo{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--sage-d);font-weight:800}
+h1{font-size:clamp(34px,5.5vw,56px);margin:14px 0 12px;font-weight:500}
+h1 em{color:var(--terra);font-style:italic}
+.sub{font-size:18px;color:var(--muted);max-width:520px}
+.hero-img{border-radius:28px;overflow:hidden;box-shadow:0 24px 50px rgba(61,90,65,.25);transform:rotate(1.2deg)}
+.hero-img img{width:100%;height:100%;min-height:340px;object-fit:cover}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.chips span{background:#fff;border:1px solid #eadfce;border-radius:99px;padding:8px 13px;font-size:14px;font-weight:700}
+.cta{display:inline-block;background:var(--terra);color:#fff;text-decoration:none;font-weight:800;font-size:18px;padding:16px 26px;border-radius:16px;box-shadow:0 10px 24px rgba(201,123,90,.35);transition:transform .15s,background .15s}
+.cta:hover{background:var(--terra-d);transform:translateY(-2px)}
+.cta.green{background:var(--sage)} .cta.green:hover{background:var(--sage-d)}
+.wrap{max-width:860px;margin:0 auto;padding:12px 20px 60px}
+.card{background:var(--card);border:1px solid #eadfce;border-radius:24px;padding:28px;box-shadow:0 12px 32px rgba(90,110,90,.10);margin:22px 0}
+label{display:block;font-weight:800;margin:14px 0 6px}
+input,select{width:100%;padding:14px;border:1.5px solid #d8d2c2;border-radius:14px;font-size:16px;background:#fff;font-family:inherit}
+input:focus,select:focus{outline:3px solid #dbe8db;border-color:var(--sage)}
+button{width:100%;padding:16px;border:0;border-radius:16px;background:var(--sage);color:#fff;font-size:18px;font-weight:800;cursor:pointer;margin-top:18px;transition:transform .15s,background .15s;font-family:inherit}
+button:hover{background:var(--sage-d);transform:translateY(-1px)}
+.small{font-size:13px;color:var(--muted);text-align:center;margin-top:10px}
+.quote{font-family:Lora,Georgia,serif;font-size:22px;line-height:1.45;border-left:4px solid var(--terra);padding-left:18px;margin:16px 0}
+.progress{height:12px;background:#eee7d6;border-radius:99px;overflow:hidden;margin:12px 0}
+.progress>div{height:100%;background:linear-gradient(90deg,var(--sage),var(--terra));width:0%;transition:width .35s}
+.item{display:flex;gap:12px;align-items:flex-start;padding:14px 8px;border-bottom:1px solid #f0e9d8;cursor:pointer;border-radius:12px;transition:background .2s}
+.item:hover{background:#fbf7ee}
+.item:last-child{border-bottom:0}
+.item input{width:24px;height:24px;accent-color:var(--sage);margin-top:2px;flex:none}
+.item b{display:block;font-size:16px}.item span{color:var(--muted);font-size:14px}
+.item.done b{text-decoration:line-through;color:var(--muted)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.tabs button{width:auto;margin:0;padding:10px 16px;font-size:15px;background:var(--sage-l);color:var(--sage-d)}
+.tabs button.on{background:var(--sage-d);color:#fff}
+.fase-img{border-radius:18px;overflow:hidden;margin:14px 0}
+.fase-img img{width:100%;height:220px;object-fit:cover}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.upsell{border:2px solid var(--terra)}
+.price{font-size:30px;font-weight:800}.old{text-decoration:line-through;color:var(--muted);font-size:18px}
+.badge{display:inline-block;background:#f3e2d6;color:#8a4b2e;padding:6px 12px;border-radius:99px;font-size:13px;font-weight:800}
+.resultado{background:var(--sage-l);border-radius:16px;padding:18px;margin-top:16px;font-size:16px}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none} html{scroll-behavior:auto}}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;display:none;z-index:20}
+.wa{position:fixed;right:16px;bottom:84px;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.2);z-index:20}
+details{padding:14px 0;border-bottom:1px solid #f0e9d8}
+summary{cursor:pointer;font-weight:800;font-size:17px}
+footer{padding:28px;text-align:center;color:var(--muted);font-size:14px}
+.hidden{display:none}
+@media(max-width:760px){
+  .hero{grid-template-columns:1fr;padding:18px 16px 4px}
+  .hero-copy{padding:0}
+  .hero-img img{min-height:240px}
+  .card{padding:20px}
+  .grid2{grid-template-columns:1fr}
+  .sticky{display:block}
+  .wa{bottom:92px}
+  h1{font-size:36px}
+}
+</style>
+</head>
+<body>
+<div class="topbar">Plano personalizado de enxoval — <a href="#perfil">Montar meu plano</a></div>
+
+<section class="hero">
+  <div class="hero-copy">
+    <div class="logo">Bebê Sem Pressa</div>
+    <h1>Mãe, <em>respira.</em><br>A gente caminha com você.</h1>
+    <p class="sub">Monte seu plano personalizado em 10 segundos, no seu perfil, sem pressa e sem culpa.</p>
+    <div class="chips"><span>✓ Plano personalizado</span><span>✓ No seu perfil</span><span>✓ Sem culpa</span></div>
+    <a class="cta" href="#perfil">Montar meu plano ↓</a>
+  </div>
+  <div class="hero-img"><img src="visual-1.webp" alt="Gestante em um quartinho de bebê calmo e aconchegante"></div>
+</section>
+
+<main class="wrap">
+  <section class="card reveal in">
+    <p class="quote">“Eu não sei nem por onde começar o enxoval. Todo mundo fala uma coisa diferente.”</p>
+    <p class="quote">“Tenho medo de comprar demais, gastar à toa e ainda faltar o essencial.”</p>
+    <p>Se você se reconheceu aí, esse checklist foi feito pra você: só o essencial, na ordem certa, no seu tempo.</p>
+  </section>
+
+  <section class="card reveal" id="perfil">
+    <span class="badge">Passo 1 de 2 — Perfil de Compra</span>
+    <h2 style="margin:12px 0 6px">Descubra seu Perfil de Compra em 10 segundos</h2>
+    <p>Sem cadastro. Escolha o clima da sua cidade e o mês previsto do parto:</p>
+    <label for="clima">Clima onde o bebê vai morar</label>
+    <select id="clima"><option value="quente">Quente</option><option value="meia">Meia-estação</option><option value="frio">Frio</option></select>
+    <label for="mes">Mês previsto do parto</label>
+    <select id="mes"><option>janeiro</option><option>fevereiro</option><option>março</option><option>abril</option><option>maio</option><option>junho</option><option>julho</option><option>agosto</option><option>setembro</option><option>outubro</option><option>novembro</option><option>dezembro</option></select>
+    <button type="button" id="btnPerfil">Ver meu perfil</button>
+    <div id="resultadoPerfil" class="resultado hidden" role="status"></div>
+  </section>
+
+  <section class="card hidden" id="captura">
+    <span class="badge">Passo 2 de 2 — Receba de forma personalizada</span>
+    <h2 style="margin:12px 0 6px">Receba seu plano personalizado</h2>
+    <p id="resumoPlano">Deixe seus dados para receber o plano no seu perfil.</p>
+    <form id="form">
+      <label for="nome">Seu nome</label>
+      <input id="nome" name="nome" required autocomplete="name" placeholder="Ex.: Ana">
+      <label for="whatsapp">Seu telefone / WhatsApp</label>
+      <input id="whatsapp" name="whatsapp" required autocomplete="tel" placeholder="(11) 99999-9999">
+      <label for="email">Seu e-mail</label>
+      <input id="email" name="email" type="email" required autocomplete="email" placeholder="voce@email.com">
+      <div aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;overflow:hidden">
+        <label for="site">Não preencha este campo</label>
+        <input id="site" name="site" tabindex="-1" autocomplete="off">
+      </div>
+      <label style="display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;line-height:1.45">
+        <input id="consentimento" name="consentimento" type="checkbox" required style="width:20px;height:20px;flex:none;margin:2px 0 0">
+        <span>Concordo em fornecer meus dados para receber meu plano e ser contatada sobre conteúdos relacionados ao enxoval. Posso solicitar a exclusão dos meus dados.</span>
+      </label>
+      <button type="submit">Receber meu plano personalizado</button>
+      <p class="small">Sem spam. Só o seu plano de enxoval, rotina e primeiros meses.</p>
+    </form>
+    <p id="msg" class="small" role="status"></p>
+  </section>
+
+  <section class="card upsell hidden" id="ofertaPlano">
+    <span class="badge">Seu plano personalizado está pronto</span>
+    <h2 id="tituloPlano" style="margin:12px 0 6px">Seu plano personalizado</h2>
+    <p id="textoPlano"></p>
+    <ol>
+      <li>Os 35 itens do enxoval, organizados por trimestre</li>
+      <li>Quando comprar cada item, por semana</li>
+      <li>O que <b>não</b> comprar agora</li>
+      <li>Mala da maternidade para mãe, bebê e documentos</li>
+    </ol>
+    <a class="cta" href="https://pay.kiwify.com.br/ljOdcSy" target="_blank" rel="noopener" style="display:block;text-align:center">Quero meu plano personalizado</a>
+    <p class="small">Pagamento seguro pela Kiwify. Garantia de 7 dias.</p>
+  </section>
+
+  <section class="card reveal">
+    <h2 style="margin-top:0">O enxoval por fase</h2>
+    <p>Toque numa fase e veja o que priorizar:</p>
+    <div class="tabs" role="tablist">
+      <button class="on" data-fase="gestacao">Gestação</button>
+      <button data-fase="0-3">0–3 meses</button>
+      <button data-fase="3-6">3–6 meses</button>
+      <button data-fase="6-12">6–12 meses</button>
+    </div>
+    <div class="fase-img"><img id="faseImg" src="visual-2.webp" alt="Enxoval de bebê organizado"></div>
+    <div id="faseTexto"><p><b>Gestação:</b> planeje no 1º trimestre, compre o essencial no 2º e complete no 3º, com calma. Comece pelo berço seguro, bebê conforto e as primeiras roupinhas.</p></div>
+  </section>
+
+  <section class="card reveal">
+    <div class="grid2" style="align-items:center">
+      <div><h2 style="margin-top:0">De mãe para mãe</h2>
+      <p>Você não precisa ter tudo pronto antes do bebê nascer. O essencial cabe numa lista pequena, e o resto a gente aprende com o bebê, um dia de cada vez. Sem pressa, sem culpa.</p></div>
+      <div class="fase-img" style="margin:0"><img src="visual-3.webp" alt="Mãe segurando o bebê recém-nascido dormindo"></div>
+    </div>
+  </section>
+
+  <section class="card reveal">
+    <h2 style="margin-top:0">Dúvidas frequentes</h2>
+    <details><summary>Quando começo o enxoval?</summary><p>Planeje no 1º trimestre, compre o essencial no 2º e complete no 3º, com calma.</p></details>
+    <details><summary>Preciso comprar tudo de uma vez?</summary><p>Não. O checklist completo organiza os 35 itens por trimestre, para você comprar aos poucos, no seu ritmo.</p></details>
+    <details><summary>E se eu comprar algo errado?</summary><p>A lista do que não comprar agora, no checklist completo, foi feita justamente para evitar esse gasto.</p></details>
+  </section>
+
+  <p style="text-align:center;color:var(--muted)">Cuidar do bebê sem pressa e sem culpa.</p>
+</main>
+<a class="wa" href="#perfil" aria-label="Montar meu plano">✆</a>
+<div class="sticky"><button onclick="document.getElementById('perfil').scrollIntoView({behavior:'smooth'})">Montar meu plano</button></div>
+<footer>Bebê Sem Pressa — Enxoval, sono, rotina e primeiros meses, passo a passo.</footer>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const FASES={
+ gestacao:['<p><b>Gestação:</b> planeje no 1º trimestre, compre o essencial no 2º e complete no 3º, com calma. Comece pelo berço seguro, bebê conforto e as primeiras roupinhas.</p>','visual-2.webp'],
+ '0-3':['<p><b>0–3 meses:</b> o bebê vive no colo e no berço. Priorize bodies, fraldas, mantas e um cantinho seguro para dormir. O resto pode esperar.</p>','visual-3.webp'],
+ '3-6':['<p><b>3–6 meses:</b> entram os brinquedos de estímulo, o tapetinho e a rotina de sonecas. É a fase de observar o ritmo do bebê, sem comparar.</p>','visual-3.webp'],
+ '6-12':['<p><b>6–12 meses:</b> começa a introdução alimentar, o bebê senta, engatinha e explora. Roupinhas maiores, cadeirinha e utensílios de refeição entram agora.</p>','visual-2.webp']
+};
+document.querySelectorAll('.tabs button').forEach(btn=>btn.addEventListener('click',()=>{
+  document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('on')); btn.classList.add('on');
+  const [html,img]=FASES[btn.dataset.fase];
+  document.getElementById('faseTexto').innerHTML=html;
+  document.getElementById('faseImg').src=img;
+}));
+document.getElementById('btnPerfil').addEventListener('click',()=>{
+  const clima=document.getElementById('clima').value;
+  const mes=document.getElementById('mes').value;
+  const texto={quente:'Perfil Calor: priorize bodies de manga curta, mantas leves e poucas peças de frio.',meia:'Perfil Meia-estação: misture manga curta e longa, com uma manta leve e uma quente.',frio:'Perfil Frio: priorize bodies de manga longa, macacões quentinhos e mantas.'}[clima];
+  const r=document.getElementById('resultadoPerfil');
+  r.innerHTML=`<b>Seu perfil para parto em ${mes}:</b> ${texto} Seu plano já vem nessa lógica.`;
+  r.classList.remove('hidden');
+  document.getElementById('tituloPlano').textContent=`Seu plano personalizado — parto em ${mes}`;
+  document.getElementById('textoPlano').textContent=`${texto} Seu plano é o Checklist Enxoval Essencial completo, com os 35 itens no seu perfil.`;
+  document.getElementById('captura').classList.remove('hidden');
+  document.getElementById('captura').scrollIntoView({behavior:'smooth'});
+});
+
+document.getElementById('form').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const form=e.currentTarget;
+  const msg=document.getElementById('msg');
+  const submit=form.querySelector('button[type="submit"]');
+  const dados={
+    nome:document.getElementById('nome').value.trim(),
+    email:document.getElementById('email').value.trim(),
+    whatsapp:document.getElementById('whatsapp').value.trim(),
+    clima:document.getElementById('clima').value,
+    mesParto:document.getElementById('mes').value,
+    consentimento:document.getElementById('consentimento').checked,
+    site:document.getElementById('site').value
+  };
+  submit.disabled=true;
+  submit.textContent='Preparando seu plano...';
+  msg.textContent='';
+  let cadastroSalvo=false;
+  try {
+    const response=await fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(dados)});
+    const result=await response.json().catch(()=>({}));
+    if(!response.ok) throw new Error(result.error || 'Não foi possível registrar seus dados agora.');
+    cadastroSalvo=true;
+  } catch(err) {
+    console.warn('Não foi possível salvar o lead:',err);
+  }
+  // A etapa do checkout deve ficar acessível mesmo quando a prévia local não tem API.
+  const oferta=document.getElementById('ofertaPlano');
+  oferta.classList.remove('hidden');
+  if(cadastroSalvo){
+    msg.textContent='Cadastro realizado! Seu plano está pronto. Toque no botão abaixo para ir ao checkout.';
+  } else {
+    msg.textContent='Seu plano está pronto para continuar. Atenção: seus dados não foram registrados nesta prévia. No site publicado, confira a conexão com o banco.';
+  }
+  oferta.scrollIntoView({behavior:'smooth',block:'start'});
+  submit.disabled=false;
+  submit.textContent='Receber meu plano personalizado';
+});
+</script>
+</body>
+</html>
